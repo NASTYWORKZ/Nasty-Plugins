@@ -1,0 +1,19 @@
+NASTY Audio: terms of use
+Copyright (c) 2026 NASTY
+
+"NASTY Audio" means the plug-ins, Readily, Accurately, their installer, and the
+guides and pictures on this page.
+
+1. You may use NASTY Audio for free, on as many of your own computers as you
+   like, also for music and other work that you sell.
+2. What you make with it is yours. Nothing is owed and no credit is needed.
+3. Please pass on the link to this page and not the files. You may not sell
+   NASTY Audio, rent it out, put it in another product or upload it elsewhere
+   without written permission.
+4. You may not present it as your own work.
+5. Parts made by others have their own licences, listed in
+   THIRD-PARTY-NOTICES.txt. Where those give you more rights, they apply.
+6. NASTY Audio comes as it is, without any warranty. As far as the law allows,
+   the makers are not liable for damage or loss from using it, lost work and
+   damaged hearing or speakers included. Save your song before you try something
+   new, and start with your speakers turned down.
